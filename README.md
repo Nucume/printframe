@@ -1,10 +1,9 @@
-<img src="printframe/data/printframe.svg" width="96" align="right" alt="">
-
-# PrintFrame
-
-A PDF viewer for Linux that prints exactly the part of a page you frame.
+<p align="center"><img src="printframe/data/printframe.svg" width="112" alt=""></p>
+<h1 align="center">PrintFrame</h1>
+<p align="center">A PDF viewer for Linux that prints exactly the part of a page you frame.
 Put an A6 frame anywhere on an A4 page, see the finished sheet in a live
-preview, and print it at true size with your printer's own options.
+preview, and print it at true size with your printer's own options.</p>
+
 
 ![An A6 frame on an A4 page, with the preview of the printed sheet](docs/screenshot.png)
 
