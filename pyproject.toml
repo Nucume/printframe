@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "printframe"
+dynamic = ["version"]
+description = "PDF viewer for Linux that prints exactly the part of a page you frame"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "Nucume" }]
+requires-python = ">=3.10"
+dependencies = ["PySide6", "PyMuPDF>=1.25", "pycups"]
+keywords = ["pdf", "printing", "cups", "crop", "a6"]
+classifiers = [
+    "Environment :: X11 Applications :: Qt",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Printing",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/Nucume/printframe"
+Issues = "https://github.com/Nucume/printframe/issues"
+
+[project.gui-scripts]
+printframe = "printframe.app:main"
+
+[tool.setuptools]
+packages = ["printframe"]
+
+[tool.setuptools.package-data]
+printframe = ["data/*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "printframe.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
